@@ -1,0 +1,29 @@
+.vendor-dashboard-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 2rem auto;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgb(0 0 0 / 0.1);
+}
+
+.vendor-applications-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.vendor-applications-table th,
+.vendor-applications-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #ccc;
+}
+
+.vendor-applications-table tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.error {
+  color: red;
+  margin-top: 1rem;
+}
